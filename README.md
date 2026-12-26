@@ -1,8 +1,19 @@
-# Food Order & Revenue Management
+# Sipariş ve Gelir Takibi
 
-A C console application for menu management, order intake, delivery processing, and revenue reporting using linked lists and file persistence.
+**C11 ile menü kayıtlarını, sipariş kuyruğunu ve gelir hesabını yöneten dosya tabanlı konsol uygulaması.**
 
-> **Kısa Türkçe özet:** Menü, sipariş, teslimat ve gelir akışını bağlı listeler ile yöneten C konsol uygulaması.
+Menüye eklenen bir ürün siparişe dönüşür. Kuyruktaki sipariş işlendiğinde tutarı gelir hesabına yansır.
+
+## Örnek kullanım
+
+Bir ürün ekleyin ve iki sipariş oluşturun. İlk siparişi işledikten sonra bekleyen siparişlerle gelir dosyasını karşılaştırın. Bağlı listeler ve dosya işlemleri bu adımları birbirine bağlar.
+
+## Çalıştırma
+
+Proje kökünde `gcc -std=c11 src/main.c -o food-order-system` komutuyla derleyin. Programı aynı dizinde başlatın ki data klasörüne erişebilsin.
+
+<details>
+<summary>Teknik ayrıntılar ve kurulum notları</summary>
 
 ## Scope
 
@@ -27,3 +38,5 @@ This is an academic data-structures project. The uploaded version keeps the orig
 ## Tech
 
 C11, linked lists, file I/O
+
+</details>
